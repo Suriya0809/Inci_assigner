@@ -1,0 +1,24 @@
+# ─────────────────────────────────────────────────────────────
+# TicketGenie — Backend dependencies
+# Install with:  pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────
+
+# Web framework + ASGI server
+fastapi
+uvicorn[standard]
+
+# AI / LLM stack
+openai                    # OpenAI (gpt-4o chat + text-embedding-3-small embeddings)
+
+# Vector store + hybrid search
+chromadb                  # persistent vector database (OpenAI embeddings)
+rank_bm25                 # BM25 keyword search (fused with semantic search)
+
+# MCP — exposes the validation checks as MCP tools (mcp_server.py)
+mcp                       # Model Context Protocol server/client SDK (FastMCP)
+
+# Data + utilities
+pandas                    # watchlist CSV handling
+requests                  # ServiceNow REST API calls
+python-dotenv             # loads backend/.env
+truststore                # trust the OS cert store (corporate proxy / SSL inspection)

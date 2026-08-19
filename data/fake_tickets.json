@@ -1,0 +1,5 @@
+{
+  "_description": "Synthetic demo tickets are DISABLED. All fallout tickets (open and closed) now live in ServiceNow and are the single source of truth. To re-enable local demo tickets, set enabled=true and add ticket objects (parsed shape from servicenow_client.parse_ticket()).",
+  "enabled": false,
+  "tickets": []
+}
